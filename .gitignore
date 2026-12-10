@@ -1,0 +1,50 @@
+# Build outputs
+dist/
+build/
+bin/
+obj/
+target/
+.vs/
+
+# Runtime and compiled files
+runtime/
+*.exe
+*.dll
+*.pdb
+*.dxil
+
+# Game assets
+*.rpf
+*.xvc
+*.xex
+*.zip
+*.rar
+*.7z
+
+# Local user data
+cache/
+data/
+logs/
+saves/
+backups/
+reports/
+*.log
+*.dmp
+settings.json
+game-folder.txt
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.user
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini

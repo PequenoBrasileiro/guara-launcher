@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Guara</AssemblyName>
+    <Product>Guará Launcher</Product>
+    <Version>0.3.0</Version>
+    <ApplicationIcon>Assets/Guara.ico</ApplicationIcon>
+    <ApplicationManifest>Assets/app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets/Guara.ico" />
+    <Resource Include="Assets/Cerrado.jpg" Condition="Exists('Assets/Cerrado.jpg')" />
+  </ItemGroup>
+</Project>
