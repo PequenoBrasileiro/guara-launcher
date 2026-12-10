@@ -50,7 +50,6 @@ quanto a usuários experientes.
 | Recurso | Descrição |
 |:--|:--|
 | Configuração inicial | Seleção e validação da pasta do jogo |
-| Interface independente | Sem dependência do launcher Old Wolf |
 | Perfis gráficos | Configurações de qualidade e desempenho |
 | Modo avançado | Personalização técnica do runtime |
 | Diagnóstico | Monitoramento e análise de logs |
