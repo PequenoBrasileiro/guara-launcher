@@ -20,6 +20,19 @@ compatibilidade e simplicidade.**
 
 </div>
 
+<!-- GUARA-DOWNLOAD-START -->
+<div align="center">
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-GUARA_0.3.0-477B52?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PequenoBrasileiro/guara-launcher/releases/download/v0.3.0/Guara.zip)
+
+**Windows x64 | ZIP | Versao experimental**
+
+[Notas da versao](https://github.com/PequenoBrasileiro/guara-launcher/releases/tag/v0.3.0) | [Todas as versoes](https://github.com/PequenoBrasileiro/guara-launcher/releases)
+
+</div>
+
+<!-- GUARA-DOWNLOAD-END -->
+
 ---
 
 ## Sobre
